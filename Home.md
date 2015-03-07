@@ -2,7 +2,7 @@
 ============
 ##*Objective* 
 ==
-We should think about a quick description
+As part of Portland State University’s ECE Capstone Project the E3VB board will be improved upon and peripheral experiments will be added. Some of the documentation for the E3VB is incorrect and vague. Correcting these errors will lead to better understanding and better reception of the E3VB. Due to the tools available, project scope, and finances modifying the existing board is not possible, but adding experiments through peripheral board(s) is possible and will possibly be added to a new board revision in the future.
 
 **Team Members:**
 
