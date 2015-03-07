@@ -3,7 +3,6 @@
 ##*Objective* 
 ==
 We should think about a quick description
---------
 
 **Team Members:**
 
