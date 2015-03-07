@@ -12,6 +12,6 @@ We should think about a quick description
 - Luis Santiago
 
 ##Links
-- [Project Proposal]()
+- [Project Proposal](https://github.com/BrandonTowell/Capstone-Team-12/blob/master/Documentation/Project%20Proposal.docx)
 - [Team - Weekly Progress Reports](https://github.com/BrandonTowell/Capstone-Team-12/tree/master/Documentation/WPRs)
 - [Files]()
