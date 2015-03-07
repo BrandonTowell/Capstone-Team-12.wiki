@@ -1,5 +1,9 @@
-Welcome to the Capstone-Team-12 wiki!
-
+#Welcome to the Capstone-Team-12 wiki!
+============
+##*Objective* 
+==
+We should think about a quick description
+--------
 
 **Team Members:**
 
@@ -7,4 +11,3 @@ Welcome to the Capstone-Team-12 wiki!
 - Travis Berger
 - Kris Gibbs
 - Luis Santiago
-
