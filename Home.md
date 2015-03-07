@@ -13,5 +13,5 @@ We should think about a quick description
 
 ##Links
 - [Project Proposal]()
-- [Team - Weekly Progress Reports](https://github.com/BrandonTowell/Capstone-Team-12/tree/master/Documentation/WPRs
+- [Team - Weekly Progress Reports](https://github.com/BrandonTowell/Capstone-Team-12/tree/master/Documentation/WPRs)
 - [Files]()
