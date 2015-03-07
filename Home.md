@@ -11,3 +11,6 @@ We should think about a quick description
 - Travis Berger
 - Kris Gibbs
 - Luis Santiago
+
+##Links
+- [Team - Weekly Progress Reports](https://github.com/BrandonTowell/Capstone-Team 12/tree/master/Documentation/WPRs)
