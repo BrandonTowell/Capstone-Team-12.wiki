@@ -13,7 +13,7 @@ As part of Portland State University’s ECE Capstone Project the E3VB board wil
 ##Links
 - [Corporate Sponsor Project Proposal](https://github.com/BrandonTowell/Capstone-Team-12/blob/master/Documentation/e3vb_capstone_project_intel_tony_muilenburg-3.docx)
 - [Project Proposal](https://github.com/BrandonTowell/Capstone-Team-12/blob/master/Documentation/Project%20Proposal.docx)
-- [Schedule](https://github.com/BrandonTowell/Capstone-Team-12/blob/master/Documentation/Team12Capstone.mpp)
+- [Schedule](https://github.com/BrandonTowell/Capstone-Team-12/blob/master/Documentation/T12ProjectSchedule.mpp)
 - [Team - Weekly Progress Reports](https://github.com/BrandonTowell/Capstone-Team-12/tree/master/Documentation/WPRs)
 - [Requirements Documents](https://github.com/BrandonTowell/Capstone-Team-12/blob/master/Documentation/Requirements%20Document.docx)
 - [BOM](https://github.com/BrandonTowell/Capstone-Team-12/blob/master/Documentation/BillOfMaterials.xlsx)
