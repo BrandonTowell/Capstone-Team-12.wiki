@@ -5,9 +5,7 @@ As part of Portland State University’s ECE Capstone Project the E3VB board wil
 
 **Team Members:**
 
-- Brandon Towell
 - Travis Berger
-- Kris Gibbs
 - Luis Santiago
 
 ##Links
